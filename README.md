@@ -9,7 +9,7 @@ Grab the latest `.pkg` from the [Releases](https://github.com/NathanColby/hihi-r
 ## Requirements
 
 - An **Apple Silicon Mac** (M1 or later) — the voice engines run on Apple's MLX / Metal.
-- On first launch, hihi sets itself up and downloads a starter voice model (a few GB). Give it a few minutes and a network connection the first time; it's a one-time step.
+- On first launch, hihi sets itself up — it builds its local voice engine and downloads a starter voice model (several GB). This **one-time** setup takes about **10–15 minutes**; give it a network connection and let it run (you'll see a setup screen until it's ready).
 
 ## Updates
 
